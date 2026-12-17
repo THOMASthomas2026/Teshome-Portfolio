@@ -4,8 +4,8 @@ const portfolioContent = {
     name: 'Teshome Awulachew Wondmneh',
     role: 'Educational Leader | School Director | Biology Educator',
     title: 'School Director, Girma Wondafrash Mekoy Secondary School',
-    shortIntro: 'An educational leader, school director, and Biology educator with experience in classroom teaching and secondary school administration.',
-    biography: 'Teshome Awulachew Wondmneh is an educational professional and school leader with academic qualifications in Biology and School Leadership. He holds a Bachelor’s Degree in Biology from Wollo University and a Master’s Degree in School Leadership from the University of Gondar. His educational journey began at Mekoy Primary School, where he completed Grades 1–8, before continuing his secondary education at Mekoy Secondary School. Throughout his professional career, Teshome has gained six years of experience teaching Biology and ten years of experience serving as a secondary school director. He currently serves as the School Director of Girma Wondafrash Mekoy Secondary School, where he continues his work in educational leadership and school administration.',
+    shortIntro: 'I am an educational leader, school director, and Biology educator with experience in classroom teaching and secondary school administration.',
+    biography: 'I am an educational professional and school leader with academic qualifications in Biology and School Leadership. I hold a Bachelor’s Degree in Biology from Wollo University and a Master’s Degree in School Leadership from the University of Gondar. My educational journey began at Mekoy Primary School, where I completed Grades 1–8, before I continued my secondary education at Mekoy Secondary School. Throughout my professional career, I have gained six years of experience teaching Biology and ten years of experience serving as a secondary school director. I currently serve as the School Director of Girma Wondafrash Mekoy Secondary School, where I continue my work in educational leadership and school administration.',
     vision: 'Learning environments where every student is known, challenged, and supported to contribute with confidence.',
     mission: 'To strengthen educational communities through principled leadership, collaborative practice, and a lasting commitment to student wellbeing.',
     values: ['Purpose before prestige', 'Care with accountability', 'Learning as a shared practice', 'Service through consistency'],
@@ -26,8 +26,8 @@ const portfolioContent = {
     { demo: false, period: 'Secondary education', title: 'Secondary education', organization: 'Mekoy Secondary School', detail: 'Continued secondary education at Mekoy Secondary School.' }
   ],
   career: [
-    { demo: false, period: '10 years of experience', role: 'School Director', organization: 'Girma Wondafrash Mekoy Secondary School', summary: 'Current school director serving in educational leadership and school administration.', contributions: ['Secondary school leadership', 'School administration'] },
-    { demo: false, period: '6 years of experience', role: 'Biology Teacher', organization: 'Secondary education', summary: 'Six years of professional experience teaching Biology.', contributions: ['Biology instruction', 'Classroom teaching'] }
+    { demo: false, period: '10 years of experience', role: 'School Director', organization: 'Girma Wondafrash Mekoy Secondary School', summary: 'I currently serve as a school director, working in educational leadership and school administration.', contributions: ['Secondary school leadership', 'School administration'] },
+    { demo: false, period: '6 years of experience', role: 'Biology Teacher', organization: 'Secondary education', summary: 'I have six years of professional experience teaching Biology.', contributions: ['Biology instruction', 'Classroom teaching'] }
   ],
   achievements: [
     { demo: true, category: 'Recognition', title: 'DEMO Leadership Recognition', issuer: 'DEMO ISSUING ORGANIZATION', date: 'DEMO DATE', description: 'Example achievement only. Confirm the award, issuer, date, and supporting document before publication.' },
