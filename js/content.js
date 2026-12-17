@@ -4,11 +4,14 @@ const portfolioContent = {
     name: 'Teshome Awulachew Wondmneh',
     role: 'Educational Leader | School Director | Biology Educator',
     title: 'School Director, Girma Wondafrash Mekoy Secondary School',
-    shortIntro: 'I am an educational leader, school director, and Biology educator with experience in classroom teaching and secondary school administration.',
-    biography: 'I am an educational professional and school leader with academic qualifications in Biology and School Leadership. I hold a Bachelor’s Degree in Biology from Wollo University and a Master’s Degree in School Leadership from the University of Gondar. My educational journey began at Mekoy Primary School, where I completed Grades 1–8, before I continued my secondary education at Mekoy Secondary School. Throughout my professional career, I have gained six years of experience teaching Biology and ten years of experience serving as a secondary school director. I currently serve as the School Director of Girma Wondafrash Mekoy Secondary School, where I continue my work in educational leadership and school administration.',
-    vision: 'Learning environments where every student is known, challenged, and supported to contribute with confidence.',
-    mission: 'To strengthen educational communities through principled leadership, collaborative practice, and a lasting commitment to student wellbeing.',
-    values: ['Purpose before prestige', 'Care with accountability', 'Learning as a shared practice', 'Service through consistency'],
+    shortIntro: 'I am an educational leader, school director, and Biology educator. I believe education is one of the strongest foundations for Ethiopia’s future.',
+    biography: 'I am an educational professional and school leader with academic qualifications in Biology and School Leadership. I hold a Bachelor’s Degree in Biology from Wollo University and a Master’s Degree in School Leadership from the University of Gondar. My educational journey began at Mekoy Primary School, where I completed Grades 1–8, before I continued my secondary education at Mekoy Secondary School. Throughout my professional career, I have gained six years of experience teaching Biology and ten years of experience serving as a secondary school director. I currently serve as the School Director of Girma Wondafrash Mekoy Secondary School, where I continue my work in educational leadership and school administration. My love for Ethiopia inspires me to serve through education, and I believe that developing knowledgeable, responsible, and capable citizens is an important contribution to our country’s future.',
+    vision: 'My vision is to contribute to an educated, responsible, and capable generation that can participate meaningfully in building a peaceful, prosperous, and developed Ethiopia.',
+    mission: 'To strengthen educational communities through principled leadership, collaborative practice, and a lasting commitment to student wellbeing and national development.',
+    philosophy: 'I believe that education is one of the strongest foundations for building a better future for our country. My commitment to education comes from my belief that developing knowledgeable, responsible, and capable citizens is essential to national progress.',
+    nationalCommitment: 'My love for Ethiopia inspires my commitment to serve through education. I believe that every meaningful contribution, however small, can create opportunities for future generations and support the development of our country.',
+    leadershipPhilosophy: 'To me, educational leadership is not simply about holding a position. It is about taking responsibility, inspiring others, creating opportunities, and working together to improve the quality of education.',
+    values: ['Purpose before prestige', 'Care with accountability', 'Learning as a shared practice', 'Service to society'],
     interests: ['School leadership', 'Teacher development', 'Student wellbeing', 'Community partnerships'],
     expertise: ['Institutional planning', 'Education leadership', 'Stakeholder engagement', 'Program development']
   },
@@ -26,8 +29,8 @@ const portfolioContent = {
     { demo: false, period: 'Secondary education', title: 'Secondary education', organization: 'Mekoy Secondary School', detail: 'Continued secondary education at Mekoy Secondary School.' }
   ],
   career: [
-    { demo: false, period: '10 years of experience', role: 'School Director', organization: 'Girma Wondafrash Mekoy Secondary School', summary: 'I currently serve as a school director, working in educational leadership and school administration.', contributions: ['Secondary school leadership', 'School administration'] },
-    { demo: false, period: '6 years of experience', role: 'Biology Teacher', organization: 'Secondary education', summary: 'I have six years of professional experience teaching Biology.', contributions: ['Biology instruction', 'Classroom teaching'] }
+    { demo: false, period: '10 years of experience', role: 'School Director', organization: 'Girma Wondafrash Mekoy Secondary School', summary: 'I serve as a school director, taking responsibility for educational leadership, school administration, and institutional improvement in service of students and the wider community.', contributions: ['Secondary school leadership', 'School administration'] },
+    { demo: false, period: '6 years of experience', role: 'Biology Teacher', organization: 'Secondary education', summary: 'I taught Biology for six years, helping students build knowledge, confidence, and a sense of responsibility toward their communities and country.', contributions: ['Biology instruction', 'Classroom teaching'] }
   ],
   achievements: [
     { demo: true, category: 'Recognition', title: 'DEMO Leadership Recognition', issuer: 'DEMO ISSUING ORGANIZATION', date: 'DEMO DATE', description: 'Example achievement only. Confirm the award, issuer, date, and supporting document before publication.' },
