@@ -22,4 +22,11 @@
   document.querySelectorAll('[data-email]').forEach((link) => { if (data.contact.email) link.href = `mailto:${data.contact.email}`; else link.hidden = true; });
   document.querySelectorAll('[data-phone]').forEach((link) => { if (data.contact.phone) link.href = `tel:${data.contact.phone}`; else link.hidden = true; });
   document.querySelectorAll('[data-contact-note]').forEach((element) => element.textContent = data.contact.note);
+  if (window.location.pathname.endsWith('/contact.html')) {
+    const contactPanel = document.querySelector('.contact-panel');
+    const contactNote = contactPanel?.querySelector('.contact-note');
+    if (contactNote) contactNote.textContent = 'Call directly for professional enquiries, educational collaboration, and school leadership conversations.';
+    const contactIntro = document.querySelector('.page-hero > p:last-child');
+    if (contactIntro) contactIntro.textContent = 'For invitations, educational collaboration, or professional enquiries, call the number below or prepare a message.';
+  }
 })();
