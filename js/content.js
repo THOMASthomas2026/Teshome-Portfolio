@@ -14,9 +14,9 @@ const portfolioContent = {
   },
   contact: {
     email: '',
-    phone: '',
+    phone: '+251 91 960 6044',
     location: '',
-    note: 'Contact details are intentionally blank until verified values are provided.',
+    note: 'Available for professional enquiries, educational collaboration, and school leadership conversations.',
     social: { linkedin: '', facebook: '', telegram: '', youtube: '', x: '', instagram: '' }
   },
   education: [
