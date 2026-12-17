@@ -1,6 +1,7 @@
 (function () {
   const pages = [['home','Home','index.html'],['about','About','about.html'],['career','Career','career.html'],['achievements','Achievements','achievements.html'],['contributions','Contributions','contributions.html'],['gallery','Gallery','gallery.html'],['publications','Publications','publications.html'],['contact','Contact','contact.html']];
-  const currentPage = ((window.location.pathname.split('/').pop() || 'index.html').replace('.html','')) || 'home';
+  const pathPage = (window.location.pathname.split('/').pop() || 'index.html').replace('.html','');
+  const currentPage = pathPage === 'index' ? 'home' : (pathPage || 'home');
   const stylesheet = document.createElement('link'); stylesheet.rel = 'stylesheet'; stylesheet.href = 'css/navigation.css'; document.head.appendChild(stylesheet); const fixedHeaderStyles = document.createElement('link'); fixedHeaderStyles.rel = 'stylesheet'; fixedHeaderStyles.href = 'css/fixed-header.css'; document.head.appendChild(fixedHeaderStyles);
   const linkFor = ([key,label,href]) => { const link = document.createElement('a'); link.href = href; link.dataset.nav = key; link.textContent = label; return link; };
   const desktopNav = document.querySelector('.desktop-nav');

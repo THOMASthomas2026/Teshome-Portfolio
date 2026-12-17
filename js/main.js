@@ -1,3 +1,8 @@
+const interactionStyles = document.createElement('link');
+interactionStyles.rel = 'stylesheet';
+interactionStyles.href = 'css/interactions.css';
+document.head.appendChild(interactionStyles);
+
 (function () {
   const data = window.portfolioContent;
   document.querySelectorAll('[data-demo-notice]').forEach((element) => element.textContent = data.demoNotice);
@@ -46,3 +51,7 @@
     if (contactIntro) contactIntro.textContent = 'I welcome thoughtful conversations about education, school leadership, community service, and practical ways to support Ethiopia’s future through people and learning.';
   }
 })();
+
+const interactionScript = document.createElement('script');
+interactionScript.src = 'js/interactions.js';
+document.body.appendChild(interactionScript);
