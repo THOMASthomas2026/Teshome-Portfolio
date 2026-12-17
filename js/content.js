@@ -1,11 +1,11 @@
 const portfolioContent = {
   demoNotice: 'DEMO CONTENT — Replace this example with verified information before publishing.',
   person: {
-    name: 'Teshome',
-    role: 'Educational Leadership & Institutional Growth',
-    title: 'Former Director, DBU Temporary Boarding School',
-    shortIntro: 'An educational leader committed to academic excellence, student development, institutional growth, and meaningful community engagement.',
-    biography: 'This demonstration biography presents Teshome as a thoughtful educational leader who believes institutions become stronger when their people are trusted, supported, and held to a clear shared purpose. Replace this paragraph with a verified biography, including confirmed responsibilities, dates, and affiliations.',
+    name: 'Teshome Awulachew Wondmneh',
+    role: 'Educational Leader | School Director | Biology Educator',
+    title: 'School Director, Girma Wondafrash Mekoy Secondary School',
+    shortIntro: 'An educational leader, school director, and Biology educator with experience in classroom teaching and secondary school administration.',
+    biography: 'Teshome Awulachew Wondmneh is an educational professional and school leader with academic qualifications in Biology and School Leadership. He holds a Bachelor’s Degree in Biology from Wollo University and a Master’s Degree in School Leadership from the University of Gondar. His educational journey began at Mekoy Primary School, where he completed Grades 1–8, before continuing his secondary education at Mekoy Secondary School. Throughout his professional career, Teshome has gained six years of experience teaching Biology and ten years of experience serving as a secondary school director. He currently serves as the School Director of Girma Wondafrash Mekoy Secondary School, where he continues his work in educational leadership and school administration.',
     vision: 'Learning environments where every student is known, challenged, and supported to contribute with confidence.',
     mission: 'To strengthen educational communities through principled leadership, collaborative practice, and a lasting commitment to student wellbeing.',
     values: ['Purpose before prestige', 'Care with accountability', 'Learning as a shared practice', 'Service through consistency'],
@@ -20,12 +20,14 @@ const portfolioContent = {
     social: { linkedin: '', facebook: '', telegram: '', youtube: '', x: '', instagram: '' }
   },
   education: [
-    { demo: true, period: 'DEMO PERIOD', title: 'Educational Leadership Studies', organization: 'DEMO INSTITUTION', detail: 'Replace with a verified qualification, institution, and completion date.' },
-    { demo: true, period: 'DEMO PERIOD', title: 'Professional Development', organization: 'DEMO PROGRAM', detail: 'Replace with a verified professional development record.' }
+    { demo: false, period: 'Academic qualification', title: "Bachelor’s Degree in Biology", organization: 'Wollo University', detail: 'Verified qualification provided for the portfolio profile.' },
+    { demo: false, period: 'Academic qualification', title: "Master’s Degree in School Leadership", organization: 'University of Gondar', detail: 'Verified qualification provided for the portfolio profile.' },
+    { demo: false, period: 'Grades 1–8', title: 'Primary education', organization: 'Mekoy Primary School', detail: 'Completed primary education at Mekoy Primary School.' },
+    { demo: false, period: 'Secondary education', title: 'Secondary education', organization: 'Mekoy Secondary School', detail: 'Continued secondary education at Mekoy Secondary School.' }
   ],
   career: [
-    { demo: true, period: 'DEMO DATES', role: 'Director', organization: 'DBU Temporary Boarding School', summary: 'Demonstration role summary. Replace with verified responsibilities, dates, and contributions.', contributions: ['DEMO contribution: strengthen collaborative planning', 'DEMO contribution: support student-centered practice'] },
-    { demo: true, period: 'DEMO DATES', role: 'Educational Program Lead', organization: 'DEMO ORGANIZATION', summary: 'Demonstration career entry for future replacement.', contributions: ['DEMO contribution: coordinate learning initiatives'] }
+    { demo: false, period: '10 years of experience', role: 'School Director', organization: 'Girma Wondafrash Mekoy Secondary School', summary: 'Current school director serving in educational leadership and school administration.', contributions: ['Secondary school leadership', 'School administration'] },
+    { demo: false, period: '6 years of experience', role: 'Biology Teacher', organization: 'Secondary education', summary: 'Six years of professional experience teaching Biology.', contributions: ['Biology instruction', 'Classroom teaching'] }
   ],
   achievements: [
     { demo: true, category: 'Recognition', title: 'DEMO Leadership Recognition', issuer: 'DEMO ISSUING ORGANIZATION', date: 'DEMO DATE', description: 'Example achievement only. Confirm the award, issuer, date, and supporting document before publication.' },

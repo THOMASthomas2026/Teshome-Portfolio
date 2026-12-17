@@ -8,6 +8,13 @@
   document.querySelectorAll('[data-person-bio]').forEach((element) => element.textContent = data.person.biography);
   document.querySelectorAll('[data-person-vision]').forEach((element) => element.textContent = data.person.vision);
   document.querySelectorAll('[data-person-mission]').forEach((element) => element.textContent = data.person.mission);
+  document.querySelectorAll('.hero-note strong').forEach((element) => element.textContent = data.person.title);
+  document.querySelectorAll('.detail-card .demo-tag').forEach((element) => { if (element.textContent.includes('Demo biography')) element.hidden = true; });
+  if (window.location.pathname.endsWith('/career.html')) {
+    document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'A professional journey spanning Biology teaching and secondary school leadership.');
+    const careerList = document.querySelector('.page-list');
+    if (careerList) careerList.innerHTML = data.career.map((entry) => `<div class="data-row"><div><span class="demo-tag" hidden>${entry.demo ? 'Demo dates' : ''}</span><p>${entry.period}</p></div><div><h3>${entry.role}</h3><p><strong>${entry.organization}</strong></p><p>${entry.summary}</p></div></div>`).join('');
+  }
   document.querySelectorAll('[data-year]').forEach((element) => element.textContent = new Date().getFullYear());
   document.querySelectorAll('.site-footer > p:last-child').forEach((element) => element.textContent = `© ${new Date().getFullYear()} Teshome · Made with ❤️ by Thomas`);
   document.querySelectorAll('[data-back-top]').forEach((button) => button.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' })));
