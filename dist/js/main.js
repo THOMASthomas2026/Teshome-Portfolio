@@ -28,9 +28,7 @@ document.head.appendChild(contentSectionStyles);
   document.querySelectorAll('.site-header .brand-mark').forEach((element) => { element.innerHTML = `<img src="${data.person.portrait}" alt="" aria-hidden="true">`; element.setAttribute('aria-hidden', 'true'); });
   document.querySelectorAll('.hero-note strong').forEach((element) => element.textContent = data.person.title);
   document.querySelectorAll('.hero-note > span:not(.note-line)').forEach((element) => { element.innerHTML = `Current role<br><strong>${data.person.title}</strong>`; });
-  document.querySelectorAll('.portrait-frame img, .lightbox img').forEach((element) => { element.src = data.person.portrait; element.alt = `Portrait of ${data.person.name}`; });
-  document.querySelectorAll('.gallery-card').forEach((card) => card.remove());
-  document.querySelectorAll('[data-gallery]').forEach((gallery) => { gallery.innerHTML = '<p class="gallery-note">This portrait is part of the professional record I use to introduce my work in education. It reflects the person behind my role: someone committed to students, teachers, and service.</p>'; });
+  document.querySelectorAll('.portrait-frame img').forEach((element) => { element.src = data.person.portrait; element.alt = `Portrait of ${data.person.name}`; });
   document.querySelectorAll('.detail-card .demo-tag').forEach((element) => { if (element.textContent.includes('Demo biography')) element.remove(); });
   if (window.location.pathname.endsWith('/career.html')) {
     document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'I understand my professional journey as a responsibility to encourage students, support teachers, strengthen institutions, and contribute to Ethiopia’s development through education.');
