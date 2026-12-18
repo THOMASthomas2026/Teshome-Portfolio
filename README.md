@@ -6,7 +6,7 @@ An editorial, static portfolio for Teshome Awulachew Wondmneh, an educational le
 
 ## Pages
 
-Home, About, Career, Achievements, Contributions, Gallery, Publications, and Contact are implemented as independent static pages with shared navigation, footer, theme, and centralized demo content.
+Home, About, Career, Achievements, Contributions, Gallery, Publications, and Contact are implemented as independent static pages with shared navigation, footer, theme, and centralized portfolio content.
 
 ## Run locally
 
@@ -26,7 +26,7 @@ Then open `http://127.0.0.1:4173`.
 
 Open `index.html` directly for a basic preview, though a local server is recommended for consistent asset loading.
 
-## Replace demo content
+## Update portfolio content
 
 Update `js/content.js`. The homepage uses the provided portrait at `assets/images/teshome-portrait.png`. Thirteen individually described document images supplied by Teshome are presented on the Achievements page from `assets/certificates/`. Amharic-language documents and conflicting certificate dates are explicitly marked for confirmation rather than being presented as translated or final facts.
 

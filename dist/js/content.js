@@ -82,4 +82,21 @@ portfolioContent.certificates = [
   { image: 'assets/certificates/dbu-etol-learning-excellence-recognition.png', orientation: 'rotate-90', title: 'Certificate of Recognition - Education Transformation Operation for Learning (ETOL) - Learning Excellence', issuer: 'Debre Berhan University', date: 'November 13, 2026', description: 'This recognition records my participation and contribution to the Training of Trainers program entitled Education Transformation Operation for Learning (ETOL) - Learning Excellence. The certificate says the training addressed professional competencies, instructional leadership, and competency-based implementation.', status: 'Verified from the certificate image supplied by me.' }
 ];
 
+const personalCertificateDescriptions = [
+  'I kept this registrar record because it documents my academic work in School Leadership at the University of Gondar and shows the academic foundation behind my leadership practice.',
+  'This record captures my Biology coursework, grades, and credit hours at Wollo University. It represents the academic preparation that continues to guide my work with students.',
+  'I completed my Bachelor of Science degree in Biology at Wollo University. This qualification gave me the subject knowledge that I bring into Biology teaching and educational leadership.',
+  'This academic record documents my Post Graduate Diploma in Teaching studies and the coursework connected with teaching Biology in secondary school.',
+  'I completed a Post Graduate Diploma in Teaching in Biology at Wollo University. The training prepared me to connect subject knowledge with effective secondary-school teaching.',
+  'I earned my Master of Arts in School Leadership from the University of Gondar. This qualification continues to support my responsibilities in school administration and leadership.',
+  'I completed 60 hours of the Summer Special Capacity Building Training Program for Secondary Leaders and achieved a score of 93.40%. I value this training as part of my continuing growth as a school leader.',
+  'This Amharic-language certificate is part of my professional record. I have kept its original form and will add the precise English title after the document has been translated accurately.',
+  'I have included this second Amharic-language certificate from my records. Its exact title and purpose should be translated before I describe the achievement in English.',
+  'I was recognized for coaching, guiding, and mentoring selected Grade 12 students at the Debre Berhan University campus. This experience reflects my belief that school leadership should directly support student success.',
+  'I completed training in Basic Computer Skills through Debre Berhan University’s Community Engagement Directorate. Strengthening these practical skills helps me work more effectively in education and school administration.',
+  'I completed training in Basic Pedagogical Skills through Debre Berhan University’s Community Engagement Directorate. The learning is directly connected to improving teaching, learning, and support for educators.',
+  'I took part in the Training of Trainers program on Education Transformation Operation for Learning - Learning Excellence at Debre Berhan University. The program focused on instructional leadership, professional competence, and competency-based education.'
+];
+portfolioContent.certificates.forEach((certificate, index) => { certificate.description = personalCertificateDescriptions[index]; });
+
 window.portfolioContent = portfolioContent;
