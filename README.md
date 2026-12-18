@@ -1,12 +1,24 @@
-# Teshome — Executive Portfolio
+# Teshome — Educational Leadership Portfolio
 
-An editorial, static portfolio for Teshome Awulachew Wondmneh, an educational leader, school director, and Biology educator.
+This is my professional portfolio as an educational leader, school director, and Biology educator. I use it to share my learning journey, my approach to supporting students and teachers, and the values that guide my service to education and Ethiopia.
 
-> **Content status:** The biography, education, professional experience, leadership values, and portrait used here come from information supplied directly by Teshome. Awards, publications, social accounts, and measured institutional outcomes are not claimed without confirmation.
+## What I want this portfolio to communicate
+
+I believe students grow when they are encouraged to ask questions, work with confidence, and see a meaningful future ahead of them. I believe teachers do their best work when they are respected, supported, and able to exchange practical ideas. My role is to help build that kind of positive learning environment through clear communication, responsible administration, collaboration, and patient daily work.
+
+Education is also my contribution to country development. I want my work to help young people become knowledgeable, responsible, capable, and ready to serve their communities. I approach challenges with a positive attitude and keep looking for practical ways to strengthen people and institutions.
 
 ## Pages
 
-Home, About, Career, Achievements, and Contact are the five main navigation pages. Supporting legacy content pages remain outside the main navigation while shared navigation, footer, theme, and centralized portfolio content are preserved.
+The main navigation contains exactly five pages:
+
+- Home
+- About
+- Career
+- Achievements
+- Contact
+
+Supporting legacy pages remain outside the main navigation so the original records are preserved without adding extra primary navigation items.
 
 ## Run locally
 
@@ -16,7 +28,7 @@ Serve the folder with any static server, for example:
 npx serve .
 ```
 
-For the included local preview helper:
+Or use the included preview helper:
 
 ```bash
 node preview-server.cjs
@@ -24,45 +36,27 @@ node preview-server.cjs
 
 Then open `http://127.0.0.1:4173`.
 
-Open `index.html` directly for a basic preview, though a local server is recommended for consistent asset loading.
+## Content and records
 
-## Update portfolio content
+The biography, education, experience, leadership values, portrait, and certificate images in this site come from information and records supplied for Teshome’s portfolio. The Achievements page presents thirteen described academic, training, and recognition records. The two Amharic certificates include English descriptions based on the visible documents.
 
-Update `js/content.js`. The homepage uses the provided portrait at `assets/images/teshome-portrait.png`. Thirteen individually described document images supplied by Teshome are presented on the Achievements page from `assets/certificates/`. The two Amharic certificates now include English translations grounded in the visible documents.
-
-## Research verification
-
-An online search was performed on 18 December 2026 for the exact name “Teshome Awulachew Wondmneh,” related school leadership terms, and the supplied school names. No reliable, identity-matched institutional profile, professional profile, interview, publication, or official record was found. Search results referring to other people or unrelated uses of “Awulachew” were excluded. Therefore, no online-discovered biographical facts have been added to the portfolio.
+I avoid claiming awards, publications, social accounts, measured institutional outcomes, or other details that do not have a supplied source. Where a contact method is not configured, the site does not invent one.
 
 ## Structure
 
 ```text
-assets/images/    media assets
-css/              tokens, global styles, layout, components, responsive rules
-js/               content data and interaction modules
-*.html            five main pages plus supporting legacy pages
+assets/images/         media assets
+assets/certificates/   certificate and academic record images
+css/                   global styles, layout, components, responsive rules
+js/                    content data and interaction modules
+*.html                 five main pages plus supporting legacy pages
+dist/                  synchronized static production output
 ```
 
 ## Deployment
 
-The site is suitable for GitHub Pages or Cloudflare Pages. Set the canonical URL placeholder in each page's metadata and update `sitemap.xml` when the final domain is known.
+This is a static site prepared for the existing GitHub repository and its configured deployment. The `dist/` directory is kept synchronized with the source pages, styles, scripts, and assets.
 
-## Development roadmap
+## Quality checks
 
-1. Confirm the supplied biography, school role wording, qualifications, experience counts, and certificate date inconsistencies before publication.
-2. Confirm permission to publish certificate previews containing seals or QR verification areas.
-3. Add approved awards, publications, institutional outcomes, social links, and contact email only when their sources are available.
-4. Add the final canonical URL, Open Graph image, favicon, `sitemap.xml`, and deployment-specific metadata.
-5. Run the static QA checklist across desktop, tablet, and mobile viewports before publishing.
-
-## Git commit plan
-
-- `feat: establish shared executive portfolio design system`
-- `feat: add eight independent portfolio pages`
-- `feat: add accessible five-item direct navigation and responsive drawer`
-- `feat: add theme persistence, gallery lightbox, and responsive drawer`
-- `docs: add content replacement and deployment roadmap`
-
-## Status
-
-The static portfolio structure and interactions are complete. Content supplied directly by Teshome is treated as the primary source; online research did not produce a reliable identity-matched source to add.
+The site has been checked across mobile, tablet, laptop, and desktop viewport sizes. Navigation, active-page states, mobile drawer behavior, certificate image loading, contact links, form behavior, keyboard focus, and local asset references have been verified.

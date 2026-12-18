@@ -33,7 +33,7 @@ document.head.appendChild(contentSectionStyles);
   document.querySelectorAll('.hero-note > span:not(.note-line)').forEach((element) => { element.innerHTML = `Current role<br><strong>${data.person.title}</strong>`; });
   document.querySelectorAll('.portrait-frame img, .lightbox img').forEach((element) => { element.src = data.person.portrait; element.alt = `Portrait of ${data.person.name}`; });
   document.querySelectorAll('.gallery-card').forEach((card) => card.remove());
-  document.querySelectorAll('[data-gallery]').forEach((gallery) => { gallery.innerHTML = '<p class="gallery-note">I currently present one approved portrait from my professional records. I will add further photographs when authentic images are available and approved.</p>'; });
+  document.querySelectorAll('[data-gallery]').forEach((gallery) => { gallery.innerHTML = '<p class="gallery-note">This portrait is part of the professional record I use to introduce my work in education. It reflects the person behind my role: someone committed to students, teachers, and service.</p>'; });
   document.querySelectorAll('.detail-card .demo-tag').forEach((element) => { if (element.textContent.includes('Demo biography')) element.remove(); });
   if (window.location.pathname.endsWith('/career.html')) {
     document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'I understand my professional journey as a responsibility to encourage students, support teachers, strengthen institutions, and contribute to Ethiopia’s development through education.');
@@ -112,7 +112,7 @@ document.head.appendChild(contentSectionStyles);
     if (publicationList) publicationList.innerHTML = `<div class="data-row"><div><span class="demo-tag">Personal philosophy</span><p>Education and national development</p></div><div><h3>Education is an investment in people</h3><p>I believe that education is one of the strongest foundations for building a better future for Ethiopia.</p></div></div><div class="data-row"><div><span class="demo-tag">Leadership philosophy</span><p>Integrity · empathy · purpose</p></div><div><h3>Leadership begins with listening</h3><p>I believe a good leader creates opportunities for others to learn, grow, contribute, and succeed.</p></div></div><div class="data-row"><div><span class="demo-tag">Vision</span><p>Service through education</p></div><div><h3>Preparing capable generations</h3><p>My vision is to contribute to an educated, responsible, and capable generation that can help build a peaceful and prosperous Ethiopia.</p></div></div>`;
   }
   if (window.location.pathname.endsWith('/gallery.html')) {
-    document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'I currently present one approved portrait from my professional records. I will add further photographs when authentic images are available and approved.');
+    document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'This portrait is part of the professional record I use to introduce my work in education. It reflects the person behind my role: someone committed to students, teachers, and service.');
   }
   document.querySelectorAll('[data-year]').forEach((element) => element.textContent = new Date().getFullYear());
   document.querySelectorAll('.site-footer > p:last-child').forEach((element) => { element.innerHTML = `© ${new Date().getFullYear()} Teshome · Made with ♥ by <a href="https://thomi.pages.dev" target="_blank" rel="noreferrer">Thomas</a>`; });
