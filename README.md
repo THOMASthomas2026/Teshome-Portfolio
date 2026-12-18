@@ -10,7 +10,7 @@ Education is also my contribution to country development. I want my work to help
 
 ## Pages
 
-The main navigation contains exactly five pages:
+The website contains exactly five public pages:
 
 - Home
 - About
@@ -18,7 +18,7 @@ The main navigation contains exactly five pages:
 - Achievements
 - Contact
 
-Supporting legacy pages remain outside the main navigation so the original records are preserved without adding extra primary navigation items.
+All portfolio information is organized within these five pages. There are no additional public portfolio pages.
 
 ## Run locally
 
@@ -49,7 +49,7 @@ assets/images/         media assets
 assets/certificates/   certificate and academic record images
 css/                   global styles, layout, components, responsive rules
 js/                    content data and interaction modules
-*.html                 five main pages plus supporting legacy pages
+*.html                 the five public pages
 dist/                  synchronized static production output
 ```
 

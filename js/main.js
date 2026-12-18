@@ -13,9 +13,6 @@ document.head.appendChild(contentSectionStyles);
   const pageMeta = {
     '/career.html': ['Career — Teshome', 'My professional journey in educational leadership, school administration, and Biology teaching.'],
     '/achievements.html': ['Achievements — Teshome', 'My academic records, professional training, and recognition in education.'],
-    '/contributions.html': ['Contributions — Teshome', 'My contribution to students, colleagues, schools, and education in Ethiopia.'],
-    '/gallery.html': ['Gallery — Teshome', 'A portrait and professional records from my work in education.'],
-    '/publications.html': ['Publications — Teshome', 'My reflections on education, leadership, service, and Ethiopia’s future.']
   };
   const currentMeta = pageMeta[window.location.pathname];
   if (currentMeta) { document.title = currentMeta[0]; document.querySelector('meta[name="description"]')?.setAttribute('content', currentMeta[1]); }
@@ -79,11 +76,6 @@ document.head.appendChild(contentSectionStyles);
     const homePublications = document.querySelector('#publications .publication-list');
     if (homePublications) homePublications.innerHTML = `<article><span>PERSONAL PHILOSOPHY</span><h3>Education is a foundation for national development</h3><a href="about.html" class="text-link">Read my philosophy <span>→</span></a></article><article><span>LEADERSHIP PHILOSOPHY</span><h3>Listening, fairness, and opportunity</h3><a href="about.html" class="text-link">Explore my approach <span>→</span></a></article>`;
   }
-  if (window.location.pathname.endsWith('/contributions.html')) {
-    document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'I see educational contribution as service: helping students, supporting schools, and working with communities to create positive change through knowledge and responsibility.');
-    const contributionGrid = document.querySelector('.detail-grid');
-    if (contributionGrid) contributionGrid.innerHTML = `<article class="detail-card"><h2>Working with people</h2><p>I value the opportunity to work with human minds. In education, I learn through living and working together, sharing ideas, and respecting the experience that each person brings.</p><p>I also believe in recognizing employees who perform their duties exceptionally well. Appreciation helps build a positive environment where people feel trusted and encouraged to do their best.</p></article><article class="detail-card"><h2>Serving through education</h2><p>My greatest motivation comes from seeing students become successful. Their progress gives meaning to my work and reminds me that educational leadership is ultimately about supporting people and expanding opportunity.</p><p>I want my contribution to help students, teachers, and colleagues grow while strengthening the wider educational environment in Ethiopia.</p></article>`;
-  }
   if (window.location.pathname.endsWith('/achievements.html')) {
     document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'I do not see these records as decorations. I see them as reminders of the learning, responsibility, and service that continue to shape the way I work.');
     const achievementList = document.querySelector('.page-list');
@@ -105,14 +97,6 @@ document.head.appendChild(contentSectionStyles);
       certificateSection.querySelectorAll('.certificate-copy .demo-tag').forEach((element) => { if (!element.textContent.trim()) element.remove(); });
       achievementList.after(certificateSection);
     }
-  }
-  if (window.location.pathname.endsWith('/publications.html')) {
-    document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'These are the ideas that guide my work in education, leadership, service, and Ethiopia’s future.');
-    const publicationList = document.querySelector('.page-list');
-    if (publicationList) publicationList.innerHTML = `<div class="data-row"><div><span class="demo-tag">Personal philosophy</span><p>Education and national development</p></div><div><h3>Education is an investment in people</h3><p>I believe that education is one of the strongest foundations for building a better future for Ethiopia.</p></div></div><div class="data-row"><div><span class="demo-tag">Leadership philosophy</span><p>Integrity · empathy · purpose</p></div><div><h3>Leadership begins with listening</h3><p>I believe a good leader creates opportunities for others to learn, grow, contribute, and succeed.</p></div></div><div class="data-row"><div><span class="demo-tag">Vision</span><p>Service through education</p></div><div><h3>Preparing capable generations</h3><p>My vision is to contribute to an educated, responsible, and capable generation that can help build a peaceful and prosperous Ethiopia.</p></div></div>`;
-  }
-  if (window.location.pathname.endsWith('/gallery.html')) {
-    document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'This portrait is part of the professional record I use to introduce my work in education. It reflects the person behind my role: someone committed to students, teachers, and service.');
   }
   document.querySelectorAll('[data-year]').forEach((element) => element.textContent = new Date().getFullYear());
   document.querySelectorAll('.site-footer > p:last-child').forEach((element) => { element.innerHTML = `© ${new Date().getFullYear()} Teshome · Made with ♥ by <a href="https://thomi.pages.dev" target="_blank" rel="noreferrer">Thomas</a>`; });
