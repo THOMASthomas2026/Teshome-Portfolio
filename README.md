@@ -28,7 +28,7 @@ Open `index.html` directly for a basic preview, though a local server is recomme
 
 ## Replace demo content
 
-Update `js/content.js`. The homepage uses the provided portrait at `assets/images/teshome-portrait.png`. The site intentionally presents no additional photography, awards, publications, or social accounts until Teshome provides or approves verified material.
+Update `js/content.js`. The homepage uses the provided portrait at `assets/images/teshome-portrait.png`. Four readable certificates supplied by Teshome are presented on the Achievements page from `assets/certificates/`; the complete source PDF is stored at `assets/documents/teshome-certificates.pdf`. Two Amharic documents remain unpublished until their titles and descriptions are confirmed.
 
 ## Research verification
 
@@ -49,10 +49,11 @@ The site is suitable for GitHub Pages or Cloudflare Pages. Set the canonical URL
 
 ## Development roadmap
 
-1. Confirm the supplied biography, school role wording, qualifications, and experience counts before publication.
-2. Add approved awards, publications, institutional outcomes, social links, and contact email only when their sources are available.
-3. Add the final canonical URL, Open Graph image, favicon, `sitemap.xml`, and deployment-specific metadata.
-4. Run the static QA checklist across desktop, tablet, and mobile viewports before publishing.
+1. Confirm the supplied biography, school role wording, qualifications, experience counts, and certificate date inconsistencies before publication.
+2. Confirm permission to publish certificate previews containing seals or QR verification areas.
+3. Add approved awards, publications, institutional outcomes, social links, and contact email only when their sources are available.
+4. Add the final canonical URL, Open Graph image, favicon, `sitemap.xml`, and deployment-specific metadata.
+5. Run the static QA checklist across desktop, tablet, and mobile viewports before publishing.
 
 ## Git commit plan
 
