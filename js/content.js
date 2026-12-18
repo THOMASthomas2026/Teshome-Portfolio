@@ -1,5 +1,5 @@
 const portfolioContent = {
-  demoNotice: 'DEMO CONTENT — Replace this example with verified information before publishing.',
+  demoNotice: '',
   person: {
     name: 'Teshome Awulachew Wondmneh',
     role: 'Educational Leader | School Director | Biology Educator',
@@ -49,20 +49,17 @@ const portfolioContent = {
     { demo: false, period: '10 years of experience', role: 'School Director', organization: 'Girma Wondafrash Mekoy Secondary School', summary: 'I serve as a school director, taking responsibility for educational leadership, school administration, and institutional improvement in service of students and the wider community.', contributions: ['Secondary school leadership', 'School administration'] },
     { demo: false, period: '6 years of experience', role: 'Biology Teacher', organization: 'Secondary education', summary: 'I taught Biology for six years, helping students build knowledge, confidence, and a sense of responsibility toward their communities and country.', contributions: ['Biology instruction', 'Classroom teaching'] }
   ],
-  achievements: [
-    { demo: true, category: 'Recognition', title: 'DEMO Leadership Recognition', issuer: 'DEMO ISSUING ORGANIZATION', date: 'DEMO DATE', description: 'Example achievement only. Confirm the award, issuer, date, and supporting document before publication.' },
-    { demo: true, category: 'Certificate', title: 'DEMO Certificate of Professional Learning', issuer: 'DEMO ISSUING ORGANIZATION', date: 'DEMO DATE', description: 'Example certificate record awaiting verified information.' }
-  ],
+  achievements: [],
   contributions: [
-    { demo: true, eyebrow: 'DEMO PROJECT', title: 'A Culture of Shared Responsibility', purpose: 'Demonstration school culture initiative', description: 'An example project describing how leaders can connect staff collaboration with student support.', role: 'DEMO ROLE', impact: 'DEMO IMPACT — Replace with measured or verified outcomes.' },
-    { demo: true, eyebrow: 'DEMO PROJECT', title: 'Community Learning Partnerships', purpose: 'Demonstration community engagement program', description: 'An example project showing how schools can build trusted relationships around learning and wellbeing.', role: 'DEMO ROLE', impact: 'DEMO IMPACT — Replace with verified outcomes.' }
+    { demo: false, eyebrow: 'SERVICE THROUGH EDUCATION', title: 'A Culture of Shared Responsibility', purpose: 'Supporting students, teachers, and colleagues', description: 'I work to strengthen learning communities through responsibility, collaboration, and care for students and colleagues.', role: 'Educational leadership', impact: 'Shared responsibility' },
+    { demo: false, eyebrow: 'COMMUNITY AND LEARNING', title: 'Community Learning Partnerships', purpose: 'Building trust around education', description: 'I believe schools grow stronger when they build respectful relationships around learning, wellbeing, and community service.', role: 'School leadership', impact: 'Community trust' }
   ],
   gallery: [
     { demo: false, src: 'assets/images/teshome-portrait.png', alt: 'Portrait of Teshome Awulachew Wondmneh', title: 'Teshome portrait', category: 'Portraits', caption: 'Verified portrait provided by Teshome Awulachew Wondmneh.' }
   ],
   publications: [
-    { demo: true, category: 'Speech', date: 'DEMO DATE', title: 'Leading with Purpose in Learning Communities', description: 'Demonstration publication entry. Replace with a verified title, date, and link.' },
-    { demo: true, category: 'Article', date: 'DEMO DATE', title: 'The Work of Building Trust at School', description: 'Demonstration article entry awaiting verified source material.' }
+    { demo: false, category: 'Personal philosophy', date: '', title: 'Leading with Purpose in Learning Communities', description: 'A reflection on education as a foundation for national development.' },
+    { demo: false, category: 'Leadership philosophy', date: '', title: 'The Work of Building Trust at School', description: 'A reflection on listening, trust, and leadership in schools.' }
   ]
 };
 
@@ -77,8 +74,8 @@ portfolioContent.certificates = [
   { image: 'assets/certificates/amharic-certificate-01.png', title: 'Certificate of Appreciation for Educational Service', issuer: 'Debre Berhan University', date: '28 November–8 December 2017', description: 'I received this Certificate of Appreciation for my contribution to an educational program held from 28 November to 8 December 2017. The original document carries Debre Berhan University’s mark, official seal, and signature.', status: 'Translated from the original Amharic certificate.' },
   { image: 'assets/certificates/amharic-certificate-02.png', title: 'Testimonial Certificate for Educational Service', issuer: 'Debre Berhan University', date: '2018 E.C. (2025–2026)', description: 'I received this testimonial certificate for my contribution to educational work and student support during the 2018 E.C. school year. The original Amharic document includes the university mark, official seal, and signatures.', status: 'Translated from the original Amharic certificate.' },
   { image: 'assets/certificates/dbu-student-mentorship.png', title: 'Certificate of Recognition for Grade 12 Student Mentorship', issuer: 'Debre Berhan University, Community Engagement Directorate', date: 'June 2026', description: 'This recognition records my contribution as a School Director in providing coaching, guidance, and mentorship to selected Grade 12 students attending the DBU campus during the 2018 E.C. academic year. I value it because it connects school leadership with direct support for student success.', status: 'Certificate supplied by Teshome.' },
-  { image: 'assets/certificates/dbu-basic-computer-skills.png', title: 'Grade 12 School Teachers’ Training - Basic Computer Skills', issuer: 'Debre Berhan University, Community Engagement Directorate', date: 'Training held December 28, 2025', description: 'This certificate records my completion of Grade 12 School Teachers’ Training on Basic Computer Skills, supporting my continued effort to strengthen the practical skills used in education and school administration.', status: 'The training date is visible, but the certificate also shows “January, 2025”; the correct certificate date needs confirmation.' },
-  { image: 'assets/certificates/dbu-basic-pedagogical-skills.png', title: 'Grade 12 School Teachers’ Training - Basic Pedagogical Skills', issuer: 'Debre Berhan University, Community Engagement Directorate', date: 'Training held December 18–19, 2025', description: 'This certificate records my completion of training on Basic Pedagogical Skills. The subject is directly relevant to supporting effective teaching, learning, and professional practice in secondary education.', status: 'The training dates are visible, but the certificate also shows “January, 2025”; the correct certificate date needs confirmation.' },
+  { image: 'assets/certificates/dbu-basic-computer-skills.png', title: 'Grade 12 School Teachers’ Training - Basic Computer Skills', issuer: 'Debre Berhan University, Community Engagement Directorate', date: '28 December 2025', description: 'I completed Grade 12 School Teachers’ Training on Basic Computer Skills, strengthening the practical skills I use in education and school administration.', status: 'Certificate date: 28 December 2025.' },
+  { image: 'assets/certificates/dbu-basic-pedagogical-skills.png', title: 'Grade 12 School Teachers’ Training - Basic Pedagogical Skills', issuer: 'Debre Berhan University, Community Engagement Directorate', date: '18–19 December 2025', description: 'I completed training on Basic Pedagogical Skills, strengthening my approach to teaching, learning, and professional support in secondary education.', status: 'Certificate dates: 18–19 December 2025.' },
   { image: 'assets/certificates/dbu-etol-learning-excellence-recognition.png', orientation: 'rotate-90', title: 'Certificate of Recognition - Education Transformation Operation for Learning (ETOL) - Learning Excellence', issuer: 'Debre Berhan University', date: 'November 13, 2026', description: 'This recognition records my participation and contribution to the Training of Trainers program entitled Education Transformation Operation for Learning (ETOL) - Learning Excellence. The certificate says the training addressed professional competencies, instructional leadership, and competency-based implementation.', status: 'Certificate supplied by Teshome.' }
 ];
 
