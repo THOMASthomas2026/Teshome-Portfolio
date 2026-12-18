@@ -28,7 +28,7 @@ Open `index.html` directly for a basic preview, though a local server is recomme
 
 ## Replace demo content
 
-Update `js/content.js`. The homepage uses the provided portrait at `assets/images/teshome-portrait.png`. Four readable certificates supplied by Teshome are presented on the Achievements page from `assets/certificates/`; the complete source PDF is stored at `assets/documents/teshome-certificates.pdf`. Two Amharic documents remain unpublished until their titles and descriptions are confirmed.
+Update `js/content.js`. The homepage uses the provided portrait at `assets/images/teshome-portrait.png`. Thirteen individually described document images supplied by Teshome are presented on the Achievements page from `assets/certificates/`. Amharic-language documents and conflicting certificate dates are explicitly marked for confirmation rather than being presented as translated or final facts.
 
 ## Research verification
 
