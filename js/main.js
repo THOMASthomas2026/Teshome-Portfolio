@@ -92,7 +92,7 @@ document.head.appendChild(contentSectionStyles);
       const snapshot = document.createElement('div');
       snapshot.className = 'section-wrap achievement-snapshot';
       snapshot.dataset.achievementSnapshot = '';
-      snapshot.innerHTML = `<div class="achievement-snapshot-grid"><article><strong>2</strong><span>university degrees</span><small>Biology & School Leadership</small></article><article><strong>13</strong><span>records presented</span><small>Academic, training, and recognition documents</small></article><article><strong>2015–2026</strong><span>learning journey</span><small>From academic foundations to professional service</small></article></div>`;
+      snapshot.innerHTML = `<div class="achievement-snapshot-grid"><article><strong>2</strong><span>university degrees</span><small>Biology & School Leadership</small></article><article><strong>13</strong><span>records presented</span><small>Academic, training, and recognition documents</small></article><article><strong>2000–2026</strong><span>learning journey</span><small>From academic foundations to professional service</small></article></div>`;
       achievementList.after(snapshot);
     }
     if (achievementList && data.certificates?.length && !document.querySelector('[data-certificate-gallery]')) {
@@ -115,7 +115,7 @@ document.head.appendChild(contentSectionStyles);
     document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'I currently present one approved portrait from my professional records. I will add further photographs when authentic images are available and approved.');
   }
   document.querySelectorAll('[data-year]').forEach((element) => element.textContent = new Date().getFullYear());
-  document.querySelectorAll('.site-footer > p:last-child').forEach((element) => element.textContent = `© ${new Date().getFullYear()} Teshome · Made with ♥ by Thomas`);
+  document.querySelectorAll('.site-footer > p:last-child').forEach((element) => { element.innerHTML = `© ${new Date().getFullYear()} Teshome · Made with ♥ by <a href="https://thomi.pages.dev" target="_blank" rel="noreferrer">Thomas</a>`; });
   document.querySelectorAll('[data-back-top]').forEach((button) => button.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' })));
   document.querySelectorAll('[data-social]').forEach((link) => { const value = data.contact.social[link.dataset.social]; if (!value) link.remove(); else { link.href = value; if (link.dataset.social === 'telegram') link.innerHTML = `${telegramIcon}<span>Telegram ←</span>`; } });
   document.querySelectorAll('[data-email]').forEach((link) => { if (data.contact.email) link.href = `mailto:${data.contact.email}`; else link.remove(); });
