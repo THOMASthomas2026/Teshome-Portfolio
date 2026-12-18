@@ -43,9 +43,7 @@ const portfolioContent = {
     { demo: true, eyebrow: 'DEMO PROJECT', title: 'Community Learning Partnerships', purpose: 'Demonstration community engagement program', description: 'An example project showing how schools can build trusted relationships around learning and wellbeing.', role: 'DEMO ROLE', impact: 'DEMO IMPACT — Replace with verified outcomes.' }
   ],
   gallery: [
-    { demo: true, src: 'assets/images/demo-portrait.png', alt: 'Placeholder portrait of a fictional educational leader in a library', title: 'Demo portrait', category: 'Portraits', caption: 'Generated demonstration image — not a photograph of Teshome.' },
-    { demo: true, src: 'assets/images/demo-portrait.png', alt: 'Placeholder editorial portrait used for portfolio demonstration', title: 'Editorial study', category: 'Portraits', caption: 'Replace with a verified professional photograph.' },
-    { demo: true, src: 'assets/images/demo-portrait.png', alt: 'Placeholder image for a school leadership portfolio', title: 'Leadership in context', category: 'Context', caption: 'Placeholder media only.' }
+    { demo: false, src: 'assets/images/teshome-portrait.png', alt: 'Portrait of Teshome Awulachew Wondmneh', title: 'Teshome portrait', category: 'Portraits', caption: 'Verified portrait provided by Teshome Awulachew Wondmneh.' }
   ],
   publications: [
     { demo: true, category: 'Speech', date: 'DEMO DATE', title: 'Leading with Purpose in Learning Communities', description: 'Demonstration publication entry. Replace with a verified title, date, and link.' },
