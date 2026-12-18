@@ -17,20 +17,10 @@ document.head.appendChild(contentSectionStyles);
   document.querySelectorAll('[data-person-bio]').forEach((element) => element.textContent = data.person.biography);
   document.querySelectorAll('[data-person-vision]').forEach((element) => element.textContent = data.person.vision);
   document.querySelectorAll('[data-person-mission]').forEach((element) => element.textContent = data.person.mission);
-  document.querySelectorAll('.site-header .brand-mark').forEach((element) => { element.innerHTML = `<img src="${data.person.portrait}" alt="" aria-hidden="true">`; element.setAttribute('aria-hidden', 'true'); });
   document.querySelectorAll('.hero-note strong').forEach((element) => element.textContent = data.person.title);
   document.querySelectorAll('.portrait-frame img').forEach((element) => { element.src = data.person.portrait; element.alt = `Portrait of ${data.person.name}`; });
-  document.querySelectorAll('.gallery-card').forEach((card, index) => { if (index > 0) card.remove(); });
-  const verifiedGalleryPortrait = document.querySelector('.gallery-card');
-  if (verifiedGalleryPortrait) {
-    verifiedGalleryPortrait.dataset.src = data.person.portrait;
-    verifiedGalleryPortrait.dataset.alt = `Portrait of ${data.person.name}`;
-    verifiedGalleryPortrait.dataset.caption = 'Verified portrait provided by Teshome Awulachew Wondmneh.';
-    const image = verifiedGalleryPortrait.querySelector('img');
-    if (image) { image.src = data.person.portrait; image.alt = `Portrait of ${data.person.name}`; }
-    const label = verifiedGalleryPortrait.querySelector('span');
-    if (label) label.textContent = '01 / Teshome portrait';
-  }
+  document.querySelectorAll('.gallery-card').forEach((card) => card.remove());
+  document.querySelectorAll('[data-gallery]').forEach((gallery) => { gallery.innerHTML = '<p class="gallery-note">The portfolio currently presents one approved portrait in the home introduction. Additional photography will be added only when authentic images are available and approved.</p>'; });
   document.querySelectorAll('.detail-card .demo-tag').forEach((element) => { if (element.textContent.includes('Demo biography')) element.hidden = true; });
   if (window.location.pathname.endsWith('/career.html')) {
     document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'I understand my professional journey as a way to serve students, strengthen institutions, and contribute to Ethiopia’s development through education.');
