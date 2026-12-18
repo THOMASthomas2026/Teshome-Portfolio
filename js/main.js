@@ -2,6 +2,10 @@ const interactionStyles = document.createElement('link');
 interactionStyles.rel = 'stylesheet';
 interactionStyles.href = 'css/interactions.css';
 document.head.appendChild(interactionStyles);
+const contentSectionStyles = document.createElement('link');
+contentSectionStyles.rel = 'stylesheet';
+contentSectionStyles.href = 'css/content-sections.css';
+document.head.appendChild(contentSectionStyles);
 
 (function () {
   const data = window.portfolioContent;
@@ -14,6 +18,17 @@ document.head.appendChild(interactionStyles);
   document.querySelectorAll('[data-person-vision]').forEach((element) => element.textContent = data.person.vision);
   document.querySelectorAll('[data-person-mission]').forEach((element) => element.textContent = data.person.mission);
   document.querySelectorAll('.hero-note strong').forEach((element) => element.textContent = data.person.title);
+  document.querySelectorAll('.portrait-frame img').forEach((element) => { element.src = data.person.portrait; element.alt = `Portrait of ${data.person.name}`; });
+  const verifiedGalleryPortrait = document.querySelector('.gallery-card');
+  if (verifiedGalleryPortrait) {
+    verifiedGalleryPortrait.dataset.src = data.person.portrait;
+    verifiedGalleryPortrait.dataset.alt = `Portrait of ${data.person.name}`;
+    verifiedGalleryPortrait.dataset.caption = 'Verified portrait provided by Teshome Awulachew Wondmneh.';
+    const image = verifiedGalleryPortrait.querySelector('img');
+    if (image) { image.src = data.person.portrait; image.alt = `Portrait of ${data.person.name}`; }
+    const label = verifiedGalleryPortrait.querySelector('span');
+    if (label) label.textContent = '01 / Teshome portrait';
+  }
   document.querySelectorAll('.detail-card .demo-tag').forEach((element) => { if (element.textContent.includes('Demo biography')) element.hidden = true; });
   if (window.location.pathname.endsWith('/career.html')) {
     document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'I understand my professional journey as a way to serve students, strengthen institutions, and contribute to Ethiopia’s development through education.');
@@ -22,12 +37,12 @@ document.head.appendChild(interactionStyles);
   }
   if (window.location.pathname.endsWith('/about.html')) {
     const detailGrid = document.querySelector('.detail-grid');
-    if (detailGrid && !detailGrid.querySelector('[data-philosophy]')) {
-      const philosophy = document.createElement('article');
-      philosophy.className = 'detail-card philosophy-card';
-      philosophy.dataset.philosophy = '';
-      philosophy.innerHTML = `<h2>My Philosophy and Love for Ethiopia</h2><p>${data.person.philosophy}</p><p>${data.person.nationalCommitment}</p><p>${data.person.leadershipPhilosophy}</p>`;
-      detailGrid.appendChild(philosophy);
+    if (detailGrid && !document.querySelector('[data-leadership-perspectives]')) {
+      const section = document.createElement('section');
+      section.className = 'section-wrap philosophy-section';
+      section.dataset.leadershipPerspectives = '';
+      section.innerHTML = `<div class="section-heading"><div><div class="section-kicker">02 / Personal perspective</div><h2>What keeps me <em>committed.</em></h2></div><p>I bring these beliefs into my work with students, colleagues, and the school community.</p></div><div class="philosophy-grid"><article class="philosophy-card"><span class="philosophy-index">01</span><h3>Professional Values</h3><p>${data.person.philosophy}</p><p>${data.person.nationalCommitment}</p></article><article class="philosophy-card"><span class="philosophy-index">02</span><h3>What Inspires Me</h3><p>${data.person.inspiration}</p></article><article class="philosophy-card"><span class="philosophy-index">03</span><h3>Leadership Philosophy</h3><p>${data.person.leadershipPhilosophy}</p></article></div>`;
+      detailGrid.after(section);
     }
   }
   if (window.location.pathname.endsWith('/contributions.html')) {

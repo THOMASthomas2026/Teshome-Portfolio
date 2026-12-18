@@ -28,7 +28,7 @@ Open `index.html` directly for a basic preview, though a local server is recomme
 
 ## Replace demo content
 
-Update `js/content.js`. Every record has a `demo` flag or `demoLabel` so unverified material remains visibly distinguishable. Replace the generated placeholder portrait at `assets/images/demo-portrait.png` with a verified image when available, then update its caption and alt text in the same content file.
+Update `js/content.js`. Every record has a `demo` flag or `demoLabel` so unverified material remains visibly distinguishable. The homepage now uses the provided verified portrait at `assets/images/teshome-portrait.png`; remaining gallery media and achievement, contribution, and publication records stay marked as demonstration content until verified source material is supplied.
 
 ## Structure
 
