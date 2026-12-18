@@ -66,6 +66,14 @@ document.head.appendChild(contentSectionStyles);
     }
   }
   if (window.location.pathname.endsWith('/index.html') || window.location.pathname === '/' || window.location.pathname === '') {
+    const homeHero = document.querySelector('.hero');
+    if (homeHero && !document.querySelector('[data-home-snapshot]')) {
+      const snapshot = document.createElement('section');
+      snapshot.className = 'section-wrap snapshot-section';
+      snapshot.dataset.homeSnapshot = '';
+      snapshot.innerHTML = `<div class="section-heading"><div><div class="section-kicker">01 / At a glance</div><h2>A career built around <em>people.</em></h2></div><p>My work brings together classroom experience, school administration, academic study, and a lasting commitment to student growth.</p></div><div class="snapshot-grid"><article><strong>10+</strong><span>years in school leadership</span></article><article><strong>6</strong><span>years teaching Biology</span></article><article><strong>2</strong><span>academic leadership qualifications</span></article><article><strong>1</strong><span>clear purpose: serve through education</span></article></div>`;
+      homeHero.after(snapshot);
+    }
     const projectGrid = document.querySelector('#contributions .project-grid');
     if (projectGrid) projectGrid.innerHTML = `<article class="project-card project-card-featured"><span class="card-number">01</span><p class="eyebrow">SERVICE THROUGH EDUCATION</p><h3>Supporting people and institutions</h3><p>I work to strengthen learning communities through responsibility, collaboration, and care for students and colleagues.</p><div class="project-meta"><span>EDUCATION</span><span>SERVICE</span></div></article><article class="project-card"><span class="card-number">02</span><p class="eyebrow">A NATIONAL COMMITMENT</p><h3>Investing in Ethiopia’s future</h3><p>My love for Ethiopia inspires me to contribute through education and to help develop knowledgeable, responsible, and capable young people.</p><div class="project-meta"><span>LEADERSHIP</span><span>PEOPLE</span></div></article>`;
     const homePublications = document.querySelector('#publications .publication-list');
@@ -80,6 +88,13 @@ document.head.appendChild(contentSectionStyles);
     document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'I do not see these records as decorations. I see them as reminders of the learning, responsibility, and service that continue to shape the way I work.');
     const achievementList = document.querySelector('.page-list');
     if (achievementList) achievementList.innerHTML = `<div class="data-row"><div><span class="demo-tag">Academic foundation</span><p>Academic qualification</p></div><div><h3>Bachelor’s Degree in Biology</h3><p><strong>Wollo University</strong></p><p>My Biology education continues to shape how I understand learning, curiosity, and responsibility.</p></div></div><div class="data-row"><div><span class="demo-tag">Academic foundation</span><p>Academic qualification</p></div><div><h3>Master’s Degree in School Leadership</h3><p><strong>University of Gondar</strong></p><p>This qualification supports my work in school administration, institutional improvement, and educational leadership.</p></div></div><div class="data-row"><div><span class="demo-tag">Professional experience</span><p>10 years leadership · 6 years Biology</p></div><div><h3>Experience in education</h3><p><strong>Teaching and school leadership</strong></p><p>I value these years because they have allowed me to serve learners, work with colleagues, and keep learning through responsibility.</p></div></div>`;
+    if (achievementList && !document.querySelector('[data-achievement-snapshot]')) {
+      const snapshot = document.createElement('div');
+      snapshot.className = 'section-wrap achievement-snapshot';
+      snapshot.dataset.achievementSnapshot = '';
+      snapshot.innerHTML = `<div class="achievement-snapshot-grid"><article><strong>2</strong><span>university degrees</span><small>Biology & School Leadership</small></article><article><strong>13</strong><span>records presented</span><small>Academic, training, and recognition documents</small></article><article><strong>2015–2026</strong><span>learning journey</span><small>From academic foundations to professional service</small></article></div>`;
+      achievementList.after(snapshot);
+    }
     if (achievementList && data.certificates?.length && !document.querySelector('[data-certificate-gallery]')) {
       const certificateSection = document.createElement('section');
       certificateSection.className = 'section-wrap certificate-section';
@@ -116,6 +131,14 @@ document.head.appendChild(contentSectionStyles);
     if (contactNote) contactNote.textContent = 'I welcome direct conversations about educational leadership, Biology teaching, school improvement, collaboration, and ways to support students.';
     const contactIntro = document.querySelector('.page-hero > p:last-child');
     if (contactIntro) contactIntro.textContent = 'I welcome thoughtful conversations about education, school leadership, community service, and practical ways to support Ethiopia’s future through people and learning.';
+    const contactGrid = document.querySelector('.contact-grid');
+    if (contactGrid && !document.querySelector('[data-contact-focus]')) {
+      const section = document.createElement('section');
+      section.className = 'section-wrap contact-focus-section';
+      section.dataset.contactFocus = '';
+      section.innerHTML = `<div class="section-heading"><div><div class="section-kicker">06 / What we can discuss</div><h2>Make the next conversation <em>useful.</em></h2></div><p>A good first conversation can clarify the challenge, identify the people involved, and turn a shared concern into a practical next step.</p></div><div class="contact-focus-grid"><article><span>01</span><h3>School improvement</h3><p>Discuss institutional priorities, school culture, planning, and practical ways to support better learning.</p></article><article><span>02</span><h3>Educational leadership</h3><p>Exchange ideas about responsible leadership, teacher support, student wellbeing, and community trust.</p></article><article><span>03</span><h3>Professional collaboration</h3><p>Connect around education, Biology teaching, training, mentorship, and service that creates lasting value.</p></article></div>`;
+      contactGrid.after(section);
+    }
   }
 })();
 
