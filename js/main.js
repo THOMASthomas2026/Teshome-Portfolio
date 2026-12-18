@@ -17,6 +17,7 @@ document.head.appendChild(contentSectionStyles);
   document.querySelectorAll('[data-person-bio]').forEach((element) => element.textContent = data.person.biography);
   document.querySelectorAll('[data-person-vision]').forEach((element) => element.textContent = data.person.vision);
   document.querySelectorAll('[data-person-mission]').forEach((element) => element.textContent = data.person.mission);
+  document.querySelectorAll('.site-header .brand-mark').forEach((element) => { element.innerHTML = `<img src="${data.person.portrait}" alt="" aria-hidden="true">`; element.setAttribute('aria-hidden', 'true'); });
   document.querySelectorAll('.hero-note strong').forEach((element) => element.textContent = data.person.title);
   document.querySelectorAll('.portrait-frame img').forEach((element) => { element.src = data.person.portrait; element.alt = `Portrait of ${data.person.name}`; });
   document.querySelectorAll('.gallery-card').forEach((card) => card.remove());
