@@ -1,8 +1,8 @@
 # Teshome — Executive Portfolio
 
-An editorial, static portfolio for Teshome, a former director of DBU Temporary Boarding School.
+An editorial, static portfolio for Teshome Awulachew Wondmneh, an educational leader, school director, and Biology educator.
 
-> **Content status:** Personal details, dates, achievements, images, and contact values in this project are demonstration content until replaced with verified information.
+> **Content status:** The biography, education, professional experience, leadership values, and portrait used here come from information supplied directly by Teshome. Awards, publications, social accounts, and measured institutional outcomes are not claimed without confirmation.
 
 ## Pages
 
@@ -28,7 +28,11 @@ Open `index.html` directly for a basic preview, though a local server is recomme
 
 ## Replace demo content
 
-Update `js/content.js`. Every record has a `demo` flag or `demoLabel` so unverified material remains visibly distinguishable. The homepage now uses the provided verified portrait at `assets/images/teshome-portrait.png`; remaining gallery media and achievement, contribution, and publication records stay marked as demonstration content until verified source material is supplied.
+Update `js/content.js`. The homepage uses the provided portrait at `assets/images/teshome-portrait.png`. The site intentionally presents no additional photography, awards, publications, or social accounts until Teshome provides or approves verified material.
+
+## Research verification
+
+An online search was performed on 18 December 2026 for the exact name “Teshome Awulachew Wondmneh,” related school leadership terms, and the supplied school names. No reliable, identity-matched institutional profile, professional profile, interview, publication, or official record was found. Search results referring to other people or unrelated uses of “Awulachew” were excluded. Therefore, no online-discovered biographical facts have been added to the portfolio.
 
 ## Structure
 
@@ -45,8 +49,8 @@ The site is suitable for GitHub Pages or Cloudflare Pages. Set the canonical URL
 
 ## Development roadmap
 
-1. Replace all demo biography, career, achievement, contribution, publication, image, and contact values in `js/content.js`.
-2. Add verified photographs and documents under `assets/` with matching alt text and captions.
+1. Confirm the supplied biography, school role wording, qualifications, and experience counts before publication.
+2. Add approved awards, publications, institutional outcomes, social links, and contact email only when their sources are available.
 3. Add the final canonical URL, Open Graph image, favicon, `sitemap.xml`, and deployment-specific metadata.
 4. Run the static QA checklist across desktop, tablet, and mobile viewports before publishing.
 
@@ -54,10 +58,10 @@ The site is suitable for GitHub Pages or Cloudflare Pages. Set the canonical URL
 
 - `feat: establish shared executive portfolio design system`
 - `feat: add eight independent portfolio pages`
-- `feat: add accessible five-item navigation and explore menu`
+- `feat: add accessible five-item direct navigation and responsive drawer`
 - `feat: add theme persistence, gallery lightbox, and responsive drawer`
 - `docs: add content replacement and deployment roadmap`
 
 ## Status
 
-The static portfolio structure and interactions are complete. Do not treat demonstration content as verified biography, professional history, achievements, contact details, or photography.
+The static portfolio structure and interactions are complete. Content supplied directly by Teshome is treated as the primary source; online research did not produce a reliable identity-matched source to add.
