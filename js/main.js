@@ -47,6 +47,12 @@ document.head.appendChild(contentSectionStyles);
       detailGrid.after(section);
     }
   }
+  if (window.location.pathname.endsWith('/index.html') || window.location.pathname === '/' || window.location.pathname === '') {
+    const projectGrid = document.querySelector('#contributions .project-grid');
+    if (projectGrid) projectGrid.innerHTML = `<article class="project-card project-card-featured"><span class="card-number">01</span><p class="eyebrow">SERVICE THROUGH EDUCATION</p><h3>Supporting people and institutions</h3><p>I work to strengthen learning communities through responsibility, collaboration, and care for students and colleagues.</p><div class="project-meta"><span>EDUCATION</span><span>SERVICE</span></div></article><article class="project-card"><span class="card-number">02</span><p class="eyebrow">A NATIONAL COMMITMENT</p><h3>Investing in Ethiopia’s future</h3><p>My love for Ethiopia inspires me to contribute through education and to help develop knowledgeable, responsible, and capable young people.</p><div class="project-meta"><span>LEADERSHIP</span><span>PEOPLE</span></div></article>`;
+    const homePublications = document.querySelector('#publications .publication-list');
+    if (homePublications) homePublications.innerHTML = `<article><span>PERSONAL PHILOSOPHY</span><h3>Education is a foundation for national development</h3><a href="about.html" class="text-link">Read my philosophy <span>→</span></a></article><article><span>LEADERSHIP PHILOSOPHY</span><h3>Listening, fairness, and opportunity</h3><a href="about.html" class="text-link">Explore my approach <span>→</span></a></article>`;
+  }
   if (window.location.pathname.endsWith('/contributions.html')) {
     document.querySelectorAll('.page-hero > p:last-child').forEach((element) => element.textContent = 'I see educational contribution as service: helping students, supporting schools, and working with communities to create positive change through knowledge and responsibility.');
   }
